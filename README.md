@@ -7,8 +7,8 @@ public pages of PekSeries.
 | Project | What it is | Built with | Status |
 |---|---|---|---|
 | [PekSeries](https://github.com/AxmedStark/PekSeries) | Android app that tracks TV series | Kotlin, Jetpack Compose, Firebase | In development, not on Google Play yet |
-| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics and following new releases | Kotlin, Jetpack Compose | Planned, no code yet |
-| [pek-platform](https://github.com/AxmedStark/pek-platform) | The code that the Android apps share | Kotlin, Gradle | Used by PekSeries |
+| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics and following new releases | Kotlin, Jetpack Compose | Just started, not on Google Play yet |
+| [pek-platform](https://github.com/AxmedStark/pek-platform) | The code that the Android apps share | Kotlin, Gradle | Used by both apps |
 | [PekSeries Telegram Bot](https://github.com/AxmedStark/PekSeries-Telegram-Bot) | New episode alerts in Telegram | Python, aiogram, PostgreSQL | First version |
 
 ## PekSeries
@@ -31,9 +31,12 @@ and [how to delete your account](https://axmedstark.github.io/PekStudios/pekseri
 
 ## PekComics
 
-The same idea for comics: read them, and know when a new one is out. The
-repository is ready, the app itself comes later. It will use `pek-platform` from
-the first day, so it starts with the same design and checks as PekSeries.
+The same idea for comics: read them, and know when a new one is out. The app has
+just started: so far it opens and shows its name. A reader for the comics you
+already have on your phone comes first, following new releases comes later. It uses
+`pek-platform`, so it has the same design and checks as PekSeries.
+
+Every change is in its [changelog](https://github.com/AxmedStark/PekComics/blob/main/CHANGELOG.md).
 
 ## pek-platform
 
@@ -50,7 +53,7 @@ when that app moves its link, so an update can never break an app by surprise.
 ```mermaid
 graph LR
     platform["pek-platform"] --> series["PekSeries"]
-    platform -. planned .-> comics["PekComics"]
+    platform --> comics["PekComics"]
 ```
 
 ## PekSeries Telegram Bot
