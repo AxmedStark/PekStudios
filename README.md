@@ -1,7 +1,8 @@
 # PekStudios
 
 Apps that tell you when the next episode or issue is out. This repository holds
-no code. It shows what the projects are and where to find them.
+no app code. It shows what the projects are and where to find them, and it has the
+public pages of PekSeries.
 
 | Project | What it is | Built with | Status |
 |---|---|---|---|
@@ -25,10 +26,13 @@ You sign in with Google. The [architecture](https://github.com/AxmedStark/PekSer
 and the [changelog](https://github.com/AxmedStark/PekSeries/blob/main/CHANGELOG.md)
 are in its repository.
 
+What happens with your data: [privacy policy](https://axmedstark.github.io/PekStudios/pekseries/privacy/)
+and [how to delete your account](https://axmedstark.github.io/PekStudios/pekseries/delete-account/).
+
 ## PekComics
 
 The same idea for comics: read them, and know when a new one is out. The
-repository is ready, the app itself comes next. It will use `pek-platform` from
+repository is ready, the app itself comes later. It will use `pek-platform` from
 the first day, so it starts with the same design and checks as PekSeries.
 
 ## pek-platform
