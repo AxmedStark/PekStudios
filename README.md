@@ -79,4 +79,6 @@ endorsed or certified by TMDB.
 
 ## License
 
-All projects are under the [Apache License 2.0](LICENSE).
+All rights reserved. The code of PekSeries, PekComics and their shared parts is
+public to read, not to reuse: see [LICENSE](LICENSE). The Telegram bot has its
+own license in its repository.
