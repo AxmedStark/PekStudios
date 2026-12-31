@@ -1,14 +1,21 @@
 # PekStudios
 
-Apps that tell you when the next episode or issue is out. This repository holds
-no app code. It shows what the projects are and where to find them, and it has the
+Android apps for the things you follow, collect and keep track of: series, comics,
+books, movies, races and more. This repository holds no app code. It shows what the projects are and where to find them, and it has the
 public pages of PekSeries.
 
 | Project | What it is | Built with | Status |
 |---|---|---|---|
-| [PekSeries](https://github.com/AxmedStark/PekSeries) | Android app that tracks TV series | Kotlin, Jetpack Compose, Firebase | In development, not on Google Play yet |
-| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics and following new releases | Kotlin, Jetpack Compose | Just started, not on Google Play yet |
-| [pek-platform](https://github.com/AxmedStark/pek-platform) | The code that the Android apps share | Kotlin, Gradle | Used by both apps |
+| [PekSeries](https://github.com/AxmedStark/PekSeries) | Android app that tracks TV series | Kotlin, Jetpack Compose, Firebase | In a closed test on Google Play |
+| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics | Kotlin, Jetpack Compose | In development, the reader works |
+| [PekMovies](https://github.com/AxmedStark/PekMovies) | Android app for digital movie releases and picking tonight's movie | Kotlin, Jetpack Compose | Just started |
+| [PekBooks](https://github.com/AxmedStark/PekBooks) | Android app for finding and reading books | Kotlin, Jetpack Compose | Just started |
+| [PekShelf](https://github.com/AxmedStark/PekShelf) | Android app for collections, such as building sets, scale models and figures | Kotlin, Jetpack Compose | Just started |
+| [PekLab](https://github.com/AxmedStark/PekLab) | Android app for electronic parts: stock, datasheets, projects and calculators | Kotlin, Jetpack Compose | Just started |
+| [PekApex](https://github.com/AxmedStark/PekApex) | Android app for racing calendars, results and countdowns | Kotlin, Jetpack Compose | Just started |
+| [PekSubs](https://github.com/AxmedStark/PekSubs) | Private Android app for subscriptions and regular payments | Kotlin, Jetpack Compose | Just started |
+| [PekRadar](https://github.com/AxmedStark/PekRadar) | Android app with quiet notifications about events in the night sky | Kotlin, Jetpack Compose | Just started |
+| [pek-platform](https://github.com/AxmedStark/pek-platform) | The code that the Android apps share | Kotlin, Gradle | Used by all the apps |
 | [PekSeries Telegram Bot](https://github.com/AxmedStark/PekSeries-Telegram-Bot) | New episode alerts in Telegram | Python, aiogram, PostgreSQL | First version |
 
 ## PekSeries
@@ -31,12 +38,28 @@ and [how to delete your account](https://axmedstark.github.io/PekStudios/pekseri
 
 ## PekComics
 
-The same idea for comics: read them, and know when a new one is out. The app has
-just started: so far it opens and shows its name. A reader for the comics you
-already have on your phone comes first, following new releases comes later. It uses
-`pek-platform`, so it has the same design and checks as PekSeries.
+Read the comics you already have on your phone, without an account.
 
-Every change is in its [changelog](https://github.com/AxmedStark/PekComics/blob/main/CHANGELOG.md).
+- **My comics:** choose your folder once, and see the covers and how far you have read
+- **Files:** opens CBZ, CBR and PDF, also straight from a browser or a file app
+- **Reader:** zoom, right to left for manga, and one long strip for webtoons
+- **Free comics:** download episodes of Pepper&Carrot and read them without the internet
+
+Following new releases comes later. Every change is in its
+[changelog](https://github.com/AxmedStark/PekComics/blob/main/CHANGELOG.md).
+
+## The new apps
+
+These seven have just started. Their build, design and checks are ready, and the
+first features are being written. This is what they are going to be:
+
+- **PekMovies:** tells you when a movie comes out digitally, and helps you pick one for tonight
+- **PekBooks:** find books, and read them in the app, also your own files
+- **PekShelf:** a list of everything you collect
+- **PekLab:** which electronic parts you have, and where they are
+- **PekApex:** when the next race is, and how the last one ended
+- **PekSubs:** what you pay for regularly, and when the next payment is due
+- **PekRadar:** a quiet note when there is something in the sky to see with your own eyes
 
 ## pek-platform
 
@@ -54,6 +77,13 @@ when that app moves its link, so an update can never break an app by surprise.
 graph LR
     platform["pek-platform"] --> series["PekSeries"]
     platform --> comics["PekComics"]
+    platform --> movies["PekMovies"]
+    platform --> books["PekBooks"]
+    platform --> shelf["PekShelf"]
+    platform --> lab["PekLab"]
+    platform --> apex["PekApex"]
+    platform --> subs["PekSubs"]
+    platform --> radar["PekRadar"]
 ```
 
 ## PekSeries Telegram Bot
@@ -69,16 +99,19 @@ the poster and a short description.
 | `/calendar` | Show when the next episodes air |
 | `/help` | Explain how it works |
 
-The bot and the app are separate: each has its own list of shows.
+The bot and PekSeries are separate: each has its own list of shows.
 
 ## Where the data comes from
 
-Show and episode data comes from [TVMaze](https://www.tvmaze.com) and
+Show and episode data in PekSeries comes from [TVMaze](https://www.tvmaze.com) and
 [TMDB](https://www.themoviedb.org). These projects use the TMDB API but are not
 endorsed or certified by TMDB.
 
+The free comics in PekComics are [Pepper&Carrot](https://www.peppercarrot.com) by
+David Revoy, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## License
 
-All rights reserved. The code of PekSeries, PekComics and their shared parts is
+All rights reserved. The code of the Android apps and their shared parts is
 public to read, not to reuse: see [LICENSE](LICENSE). The Telegram bot has its
 own license in its repository.
