@@ -1,15 +1,15 @@
 # PekStudios
 
 Android apps for the things you follow, collect and keep track of: series, comics,
-books, movies, races and more. This repository holds no app code. It shows what the projects are and where to find them, and it has the
-public pages of PekSeries.
+books, movies, races and more. This repository holds no app code. It shows what the
+projects are and where to find them, and it has the public pages of PekSeries.
 
 | Project | What it is | Built with | Status |
 |---|---|---|---|
 | [PekSeries](https://github.com/AxmedStark/PekSeries) | Android app that tracks TV series | Kotlin, Jetpack Compose, Firebase | In a closed test on Google Play |
 | [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics | Kotlin, Jetpack Compose | In development, the reader works |
+| [PekBooks](https://github.com/AxmedStark/PekBooks) | Android app for reading books | Kotlin, Jetpack Compose | In development, the reader works |
 | [PekMovies](https://github.com/AxmedStark/PekMovies) | Android app for digital movie releases and picking tonight's movie | Kotlin, Jetpack Compose | Just started |
-| [PekBooks](https://github.com/AxmedStark/PekBooks) | Android app for finding and reading books | Kotlin, Jetpack Compose | Just started |
 | [PekShelf](https://github.com/AxmedStark/PekShelf) | Android app for collections, such as building sets, scale models and figures | Kotlin, Jetpack Compose | Just started |
 | [PekLab](https://github.com/AxmedStark/PekLab) | Android app for electronic parts: stock, datasheets, projects and calculators | Kotlin, Jetpack Compose | Just started |
 | [PekApex](https://github.com/AxmedStark/PekApex) | Android app for racing calendars, results and countdowns | Kotlin, Jetpack Compose | Just started |
@@ -45,16 +45,28 @@ Read the comics you already have on your phone, without an account.
 - **Reader:** zoom, right to left for manga, and one long strip for webtoons
 - **Free comics:** download episodes of Pepper&Carrot and read them without the internet
 
-Following new releases comes later. Every change is in its
+Following new releases comes later: its screens are being tried in the development
+version, with made-up comics. Every change is in its
 [changelog](https://github.com/AxmedStark/PekComics/blob/main/CHANGELOG.md).
+
+## PekBooks
+
+Read the books you already have on your phone, without an account.
+
+- **My books:** choose your folder once, and see the covers and how far you have read
+- **Files:** opens EPUB, FB2, TXT and PDF, also straight from a browser or a file app
+- **Reader:** text size, font, colors and margins, and every book opens where you stopped
+- **Bookmarks and search:** mark a page, and find words inside a book (not in PDF yet)
+
+Finding new books comes later. Every change is in its
+[changelog](https://github.com/AxmedStark/PekBooks/blob/main/CHANGELOG.md).
 
 ## The new apps
 
-These seven have just started. Their build, design and checks are ready, and the
+These six have just started. Their build, design and checks are ready, and the
 first features are being written. This is what they are going to be:
 
 - **PekMovies:** tells you when a movie comes out digitally, and helps you pick one for tonight
-- **PekBooks:** find books, and read them in the app, also your own files
 - **PekShelf:** a list of everything you collect
 - **PekLab:** which electronic parts you have, and where they are
 - **PekApex:** when the next race is, and how the last one ended
@@ -67,6 +79,8 @@ Everything the Android apps have in common, in one place:
 
 - the theme, buttons, cards, loading and error views
 - the internet code, with cache, time limit and retry
+- the sign-in with Google and the notifications
+- the code for files: folders, zips, the pages of a PDF and zoom
 - the build setup and the list of library versions
 - the checks that run on every pull request
 
