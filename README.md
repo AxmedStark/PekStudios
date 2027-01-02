@@ -7,8 +7,8 @@ projects are and where to find them, and it has the public pages of PekSeries.
 | Project | What it is | Built with | Status |
 |---|---|---|---|
 | [PekSeries](https://github.com/AxmedStark/PekSeries) | Android app that tracks TV series | Kotlin, Jetpack Compose, Firebase | In a closed test on Google Play |
-| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics | Kotlin, Jetpack Compose | In development, the reader works |
-| [PekBooks](https://github.com/AxmedStark/PekBooks) | Android app for reading books | Kotlin, Jetpack Compose | In development, the reader works |
+| [PekComics](https://github.com/AxmedStark/PekComics) | Android app for reading comics | Kotlin, Jetpack Compose, Firebase | In development, the reader works |
+| [PekBooks](https://github.com/AxmedStark/PekBooks) | Android app for finding and reading books | Kotlin, Jetpack Compose | In development, the reader and the book search work |
 | [PekMovies](https://github.com/AxmedStark/PekMovies) | Android app for digital movie releases and picking tonight's movie | Kotlin, Jetpack Compose | Just started |
 | [PekShelf](https://github.com/AxmedStark/PekShelf) | Android app for collections, such as building sets, scale models and figures | Kotlin, Jetpack Compose | Just started |
 | [PekLab](https://github.com/AxmedStark/PekLab) | Android app for electronic parts: stock, datasheets, projects and calculators | Kotlin, Jetpack Compose | Just started |
@@ -38,28 +38,30 @@ and [how to delete your account](https://axmedstark.github.io/PekStudios/pekseri
 
 ## PekComics
 
-Read the comics you already have on your phone, without an account.
+Read the comics you already have on your phone.
 
 - **My comics:** choose your folder once, and see the covers and how far you have read
 - **Files:** opens CBZ, CBR and PDF, also straight from a browser or a file app
 - **Reader:** zoom, right to left for manga, and one long strip for webtoons
 - **Free comics:** download episodes of Pepper&Carrot and read them without the internet
 
-Following new releases comes later: its screens are being tried in the development
-version, with made-up comics. Every change is in its
+Following new releases comes later. The development version already has the sign-in
+with Google, a profile page, and the screens to search and follow comics, still with
+made-up ones. Every change is in its
 [changelog](https://github.com/AxmedStark/PekComics/blob/main/CHANGELOG.md).
 
 ## PekBooks
 
-Read the books you already have on your phone, without an account.
+Read the books you already have on your phone and look up new ones, without an account.
 
 - **My books:** choose your folder once, and see the covers and how far you have read
 - **Files:** opens EPUB, FB2, TXT and PDF, also straight from a browser or a file app
 - **Reader:** text size, font, colors and margins, and every book opens where you stopped
 - **Bookmarks and search:** mark a page, and find words inside a book (not in PDF yet)
+- **Find books:** search by title, author or ISBN, and see what a book is about and its editions
 
-Finding new books comes later. Every change is in its
-[changelog](https://github.com/AxmedStark/PekBooks/blob/main/CHANGELOG.md).
+Lists of what you want to read, are reading and have finished come next. Every
+change is in its [changelog](https://github.com/AxmedStark/PekBooks/blob/main/CHANGELOG.md).
 
 ## The new apps
 
@@ -120,6 +122,8 @@ The bot and PekSeries are separate: each has its own list of shows.
 Show and episode data in PekSeries comes from [TVMaze](https://www.tvmaze.com) and
 [TMDB](https://www.themoviedb.org). These projects use the TMDB API but are not
 endorsed or certified by TMDB.
+
+The book search in PekBooks uses [Open Library](https://openlibrary.org).
 
 The free comics in PekComics are [Pepper&Carrot](https://www.peppercarrot.com) by
 David Revoy, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
